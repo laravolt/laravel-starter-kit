@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d129c1c87fdca4748c08ce4d95872640",
+    "content-hash": "951f925e7ce557a7fc87a7d7207dcb02",
     "packages": [
         {
             "name": "akaunting/laravel-setting",
@@ -2531,16 +2531,16 @@
         },
         {
             "name": "laravolt/laravolt",
-            "version": "v8.4.1",
+            "version": "v8.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravolt/laravolt.git",
-                "reference": "66e70da1a345193ebe41c240ca199e5d7358e57c"
+                "reference": "d621021879097537623d056e4064a1c3f3b26040"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravolt/laravolt/zipball/66e70da1a345193ebe41c240ca199e5d7358e57c",
-                "reference": "66e70da1a345193ebe41c240ca199e5d7358e57c",
+                "url": "https://api.github.com/repos/laravolt/laravolt/zipball/d621021879097537623d056e4064a1c3f3b26040",
+                "reference": "d621021879097537623d056e4064a1c3f3b26040",
                 "shasum": ""
             },
             "require": {
@@ -2660,9 +2660,9 @@
             ],
             "support": {
                 "issues": "https://github.com/laravolt/laravolt/issues",
-                "source": "https://github.com/laravolt/laravolt/tree/v8.4.1"
+                "source": "https://github.com/laravolt/laravolt/tree/v8.4.2"
             },
-            "time": "2026-11-24T06:03:41+00:00"
+            "time": "2026-12-31T09:43:47+00:00"
         },
         {
             "name": "lavary/laravel-menu",
